@@ -1,0 +1,108 @@
+:root {
+  --accent: #0d6efd;
+  --dark: #0b1d33;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #24343f;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Navbar */
+#mainNav {
+  background-color: rgba(11, 29, 51, 0.95);
+  transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff !important;
+}
+
+.navbar-brand i {
+  color: var(--accent) !important;
+}
+
+.navbar-nav .nav-link {
+  color: #eef3f8 !important;
+  font-weight: 500;
+  margin-left: 1rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #6fb1fc !important;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600&auto=format&fit=crop&q=80")
+    center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 29, 51, 0.5),
+    rgba(11, 29, 51, 0.8)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Destination cards */
+.destination-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.destination-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Accordion */
+.accordion-button:not(.collapsed) {
+  background-color: #e7f1ff;
+  color: var(--accent);
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+/* Footer */
+#mainFooter {
+  background-color: var(--dark);
+}
